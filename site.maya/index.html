@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jogo de Arquitetura & Urbanismo</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Arquitetura & Urbanismo em Pixel Art</h1>
+    <p>Crie sua cidade pixelada e aprenda sobre urbanismo!</p>
+    <button id="acessibilidadeBtn" onclick="alternarAcessibilidade()">A+</button>
+  </header>
+
+  <section id="intro">
+    <h2>Sobre o Jogo</h2>
+    <p>Construa sua própria cidade em pixel art, planejando residenciais, parques e muito mais!</p>
+    <button id="startBtn" onclick="iniciarJogo()">Iniciar Jogo</button>
+  </section>
+
+  <section id="jogo" class="hidden">
+    <h2>Monte Seu Projeto</h2>
+    <div id="tools">
+      <div class="tool residencial" onclick="adicionar('Residencial')">🏠</div>
+      <div class="tool comercial" onclick="adicionar('Comercial')">🏢</div>
+      <div class="tool parque" onclick="adicionar('Parque')">🌳</div>
+      <div class="tool escola" onclick="adicionar('Escola')">🏫</div>
+      <div class="tool hospital" onclick="adicionar('Hospital')">🏥</div>
+    </div>
+
+    <h3>Elementos Adicionados:</h3>
+    <ul id="lista"></ul>
+    <p><b>Pontuação:</b> <span id="pontos">0</span></p>
+    <button onclick="finalizar()">Finalizar Projeto</button>
+    <p id="dica">Dica: Planeje bem sua cidade para garantir o crescimento!</p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Jogo de Arquitetura & Urbanismo. Todos os direitos reservados.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
